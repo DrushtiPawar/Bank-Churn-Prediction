@@ -13,9 +13,9 @@ Repository Structure
  `Bank Churn Dashboard.pbix` – Interactive Power BI report visualizing churn rates by geography, age group, tenure, and risk segment.
 
 Key Insights & Findings
-Overall Churn Rate:** Identified key churn patterns across customer segments, credit score tiers, and account activity status.
-High-Risk Demographics:** Highlighted elevated churn risk among specific age brackets, inactive members, and single-product vs. multi-product holders.
-Actionable Retention Strategy:** Used model risk scores (`Bank_Churn_Scored.csv`) to segment customers into High, Medium, and Low churn risk tiers for targeted retention campaigns.
+Overall Churn Rate: Identified key churn patterns across customer segments, credit score tiers, and account activity status.
+High-Risk Demographics: Highlighted elevated churn risk among specific age brackets, inactive members, and single-product vs. multi-product holders.
+Actionable Retention Strategy: Used model risk scores (`Bank_Churn_Scored.csv`) to segment customers into High, Medium, and Low churn risk tiers for targeted retention campaigns.
 
 Tools & Technologies
 Python: Pandas, NumPy, Scikit-Learn (Data Cleaning & Predictive Modeling)
